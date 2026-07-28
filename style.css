@@ -2505,26 +2505,67 @@ button {
     height: 48vh;
   }
 
+/* memory — MOBILE */
 
-  /* memory */
+.memory {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
 
-  .polaroid {
-    top: 18%;
+  padding:
+    70px 20px
+    max(75px, env(safe-area-inset-bottom));
 
-    width:
-      min(300px, 72vw);
-  }
+  overflow-y: auto;
+}
 
-  .caption {
-    top: 68%;
+/* รูป */
 
-    padding:
-      0 20px;
-  }
+.memory .polaroid {
+  position: relative;
+  top: auto;
 
-  .caption .line {
-    font-size: 15px;
-  }
+  flex: 0 0 auto;
+
+  width: min(290px, 72vw);
+
+  margin-top: 55px;
+}
+
+/* ข้อความอยู่ต่อจากรูปจริง ๆ */
+
+.memory .caption {
+  position: relative;
+  top: auto;
+
+  width: 100%;
+  max-width: 360px;
+
+  margin-top: 42px;
+  padding: 0 18px;
+
+  flex: 0 0 auto;
+}
+
+.memory .caption .line {
+  margin: 4px 0;
+
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* ปุ่มอยู่หลังข้อความ */
+
+.memory .keep-btn {
+  position: relative;
+  bottom: auto;
+
+  flex: 0 0 auto;
+
+  margin-top: auto;
+  padding-top: 35px;
+}
 
   .kept {
     display: none;
